@@ -13,4 +13,4 @@ Le **Blog des Lauréats** s'appuie sur des technologies web et mobile complémen
 - **Laravel et Sanctum — Sécurité et authentification :** Laravel prend en charge la validation et la protection des formulaires; Sanctum gère l'authentification et les jetons d'accès aux API.
 - **PHPUnit — Tests automatisés :** vérifie le fonctionnement des fonctionnalités et aide à détecter les erreurs introduites par les évolutions du code.
 - **Git — Gestion des versions :** conserve l'historique du code, suit les modifications et permet d'organiser le travail à l'aide de branches.
-- - **PHP natif :** Le langage utilisé pour développer des fonctionnalités côté serveur sans framework, en gérant directement les traitements Backend et les échanges avec la base de données.
+- **PHP natif :** Le langage utilisé pour développer des fonctionnalités côté serveur sans framework, en gérant directement les traitements Backend et les échanges avec la base de données.
