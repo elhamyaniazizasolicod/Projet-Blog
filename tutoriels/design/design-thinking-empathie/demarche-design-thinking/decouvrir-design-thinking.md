@@ -134,17 +134,3 @@ Choisir les fonctionnalités prioritaires, créer une maquette, la tester avec l
           PLATEFORME DE COURS
 ```
 
----
-
-## 3. Résultat attendu pour le projet
-
-À la fin de cette démarche, nous devons avoir :
-
-- Une bonne compréhension des besoins des apprenants, des formateurs et de l'administrateur.
-- Un problème clairement identifié.
-- Des solutions adaptées aux utilisateurs.
-- Des maquettes des pages principales.
-- Un prototype testé avec les utilisateurs.
-- Une liste des fonctionnalités prioritaires pour le MVP.
-
-**Conclusion :** le Design Thinking permet de créer une Plateforme de Cours simple et utile, adaptée aux besoins des apprenants, des formateurs et de l'administrateur.
