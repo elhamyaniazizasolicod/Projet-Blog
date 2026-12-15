@@ -1,34 +1,35 @@
-# Vision Produit – Blog des Lauréats
+# Vision Produit : Blog des Lauréats
 
-## 1. Point de Vue (POV)
+## 1. Énoncé Point of View (POV)
+- **Pour qui :** les visiteurs qui lisent les articles, les lauréats qui publient et les administrateurs qui modèrent, à Solicode Tanger.
+- **Besoin :** un blog simple et minimaliste pour trouver vite des articles courts, avec images, organisés par catégories et par niveaux, dans une langue simple pour débutants.
+- **Insight terrain :** d'après les interviews du 13/11/2026, les utilisateurs ont du mal à trouver rapidement les articles et à retrouver les anciennes publications, parce que le contenu est mal organisé et les descriptions trop longues.
 
-- **Pour qui :**
-  - **Les apprenants :** qui cherchent à mieux comprendre le monde professionnel et à préparer leur accès aux stages et à l'emploi.
-  - **Les lauréats diplômés :** qui souhaitent partager leurs expériences et valoriser leurs compétences et leurs parcours.
-  - **L'équipe pédagogique :** qui souhaite maintenir le lien avec les lauréats et accompagner les apprenants dans leur insertion professionnelle.
+## 2. Énoncé de la Vision Produit (Product Goal)
+- **Pour :** les visiteurs, les lauréats et les administrateurs de la communauté Solicode Tanger.
+- **Qui :** veulent consulter, publier et modérer des articles d'expérience, sans se perdre dans une navigation compliquée.
+- **Le produit :** le **Blog des Lauréats**.
+- **Est une :** plateforme web de publication et de consultation d'articles, avec une application mobile de lecture.
+- **Qui apporte :** un espace centralisé et modéré où les articles sont classés par catégories et par niveaux, avec une description courte et une image pour chacun.
+- **Contrairement aux :** contenus dispersés et difficiles à retrouver, sans organisation ni historique.
+- **Notre produit :** offre une lecture simple en langue accessible, des filtres par catégorie, niveau et vues, un historique et des profils de lauréats.
 
-- **Besoin :** Disposer d'un espace centralisé pour découvrir des expériences professionnelles réelles, partager des conseils et consulter les profils des lauréats.
+## 3. Piliers Stratégiques
+- **Simplicité :** interface minimaliste, navigation bien organisée, descriptions courtes.
+- **Découverte :** filtres par catégorie, niveau et vues, recherche par titre ou mot-clé, recommandations et historique.
+- **Qualité éditoriale :** articles modérés avant publication, langue simple, articles avec images.
+- **Valorisation des auteurs :** profil de lauréat et profil personnel, avec la liste de ses articles publiés.
 
-- **Problème actuel :** Les apprenants ont des difficultés à trouver des informations concrètes sur les parcours après Solicode et les exigences du monde professionnel. De leur côté, les lauréats disposent de peu d'espaces dédiés pour partager leurs expériences et présenter leurs compétences aux recruteurs.
+## 4. Indicateurs de Succès (objectifs, pas des résultats)
+- Les indicateurs ci-dessous sont des objectifs fixés dans la note de cadrage : ils ne sont pas atteints à ce jour.
+- Au moins 50 articles hébergés au premier trimestre.
+- Temps de chargement d'un article inférieur à 300 ms.
+- Interface 100 % responsive.
+- Aucun de ces trois objectifs n'est mesuré ni validé en Sprint 0 : ils seront vérifiés lors des sprints suivants.
 
-## 2. Vision Produit (Product Goal)
-
-Développer le **Blog des Lauréats**, une plateforme web dédiée à la communauté Solicode, qui permet aux apprenants de mieux préparer leur insertion professionnelle grâce aux expériences des diplômés.
-
-La plateforme permet également aux lauréats de partager leurs parcours, de présenter leurs compétences à travers des profils professionnels et de gagner en visibilité auprès des apprenants, des formateurs et des recruteurs.
-
-## 3. Piliers du Projet
-
-1. **Partage d'expérience :** Permettre aux lauréats de publier des articles sur leurs parcours, leurs réussites, leurs difficultés et leurs expériences professionnelles.
-
-2. **Profils auteurs :** Présenter chaque lauréat à travers un profil professionnel contenant sa biographie, sa formation, ses compétences, ses expériences, ses projets et son CV.
-
-3. **Qualité éditoriale :** Vérifier les comptes des lauréats et modérer les articles avant leur publication, avec les statuts `brouillon`, `en attente`, `publié` et `archivé`.
-
-4. **Simplicité :** Proposer une plateforme accessible sur ordinateur et téléphone, avec une navigation claire, des contenus organisés et une recherche simple.
-
-## 4. Objectifs chiffrés
-
-- **30 lauréats contributeurs** durant la première année.
-- **50 articles publiés** durant les six premiers mois.
-- **Temps de chargement :** viser moins de 300 ms pour les pages principales.
+## Documents associés
+- [Note de cadrage](../cadrage/note-cadrage.md)
+- [Stack technique](../cadrage/stack-technique.md)
+- [Carte d'Empathie](../analyse/empathie.md)
+- [Fiches Personas](../analyse/personas.md)
+- [Product Backlog](../../scrum/product-backlog.md)
