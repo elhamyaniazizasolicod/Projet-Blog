@@ -88,3 +88,4 @@ Le Sprint 0 est considéré comme terminé lorsque les éléments suivants sont 
 - [ ] Les étapes d'installation et de lancement sont documentées dans le `README.md`.
 - [ ] Aucun secret ou mot de passe n'est versionné dans le dépôt Git.
 - [ ] Le Product Owner a examiné les livrables et donné son accord sur la fin du Sprint 0.
+
