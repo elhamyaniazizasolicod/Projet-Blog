@@ -2,6 +2,7 @@
 
 ## 1. Objectifs & Acteurs du Flux
 
+
 ### Acteurs Cibles
 - **Youssef (L'Apprenant Lecteur) :** Vient chercher des retours d'expérience concrets, des conseils d'entretien et des tutoriels techniques.
 - **Sara (La Lauréate Auteure) :** Souhaite accéder rapidement à son espace pour rédiger un nouvel article ou consulter ses parutions.
