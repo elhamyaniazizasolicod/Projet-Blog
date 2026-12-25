@@ -5,6 +5,8 @@
 
 ## Contexte
 
+
+
 À partir du Sprint 1, l'application doit traiter des règles métier (filtrage des articles publiés, calcul du temps de lecture, gestion d'un article absent) tout en restant simple à lire, tester et faire évoluer sur les sprints suivants.
 
 ## Options Envisagées
